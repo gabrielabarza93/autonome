@@ -1,0 +1,7 @@
+# Documentos com dados pessoais ficam fora do repositório
+*.docx
+*.pdf
+*.csv
+*.jpg
+*.jpeg
+*.png
