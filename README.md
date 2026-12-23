@@ -16,7 +16,7 @@ Projeto da disciplina Atividade Extensionista II, do CST em Análise e Desenvolv
 
 ## Como usar
 
-Baixe o arquivo `index.html` e abra no navegador. Não precisa instalar nada.
+Acesse https://gabrielabarza93.github.io/autonome/ no celular ou no computador. Não precisa instalar nada.
 
 ## Acessibilidade
 
